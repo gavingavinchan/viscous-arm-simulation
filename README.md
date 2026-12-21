@@ -2,6 +2,8 @@
 
 CAD-derived URDF, MuJoCo simulation, and a browser model explorer for the Viscous Arm. Built from Gavin's 18 September 2026 STEP/F3Z exports. These are already the shorter Viscous assembly, despite their Maker Arm filenames.
 
+**[Bimanual tank and underwater camera visualizer](viewer/camera-rail/)** — [download Camera-rail.html](https://github.com/gavingavinchan/viscous-arm-simulation/raw/refs/heads/main/viewer/camera-rail/Camera-rail.html) and open it locally in a WebGL 2 browser. Slide the camera from back to front, change pitch, and compare the resting and lifting arms with the same field of view. The file runs offline.
+
 For the cinematic website film using these same CAD arms, see [Propeller-cleaning animation](cinematic/README.md). Its editable Blender scene shows a twin-arm underwater robot anchoring to and polishing a ship propeller; [the local playback page](cinematic/index.html) includes the rendered video and download links.
 
 For standalone product-launch films in **silver and anodized black**, see the [Viscous launch comparison page](cinematic/launch/index.html) and [production notes](cinematic/launch/README.md). Both variants include a 1080p/24 fps master, web copy, editable Blender scene and shot-review stills.
